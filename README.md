@@ -40,4 +40,4 @@ The application allows users to:
 Compile the program using a C++ compiler:
 
 ```bash
-g++ main.cpp -o student_management
+g++ main.cpp -o student_management 
